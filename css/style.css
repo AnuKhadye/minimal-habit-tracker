@@ -1,0 +1,42 @@
+:root {
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --text-muted: #6b7280;
+    --border: #e5e7eb;
+    --hover: #f3f4f6;
+    --radius: 8px;
+}
+
+* {box-sizing: border-box;}
+
+body {
+    margin: 0;
+    font-family: system-ui, apple-system, sans-serif;
+    color: var(--text);
+    background-color: var(--bg);
+    line-height: 1.5;
+}
+
+.app {
+    display: flex;
+    gap: 32px;
+    max-width: 1000px;
+    margin: 48px auto;
+    padding: 0 24px;
+}
+
+.sidebar {
+    width: 180px;
+    flex-shrink: 0;
+    border-right: 1px solid var(--border);
+    padding-right: 16px;
+}
+
+.sidebar-title {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin: 0 0 12px;
+}
+
+.habit-list { list-style: none; margin: 0; padding: 0;}

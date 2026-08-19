@@ -7,10 +7,16 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main id="app">
-        <h1>Habit Tracker</h1>
-    </main>
-
+    <div class="app">
+        <aside class="sidebar">
+            <h2 class="sidebar-title">Habits</h2>
+            <ul id="habit-list" class="habit-list"></ul>
+            <button id="new-habit-btn" class="link-btn">+ New habit</button>
+        </aside>
+        <main class="panel">
+            <div id="habit-detail" ></div>
+        </main>
+    </div>
     <script type="module" src="js/main.js"></script>
 </body>
 </html>
