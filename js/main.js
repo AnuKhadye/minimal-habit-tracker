@@ -11,3 +11,11 @@ if (state.habits.length === 0) {
 
 render();
 window.debugState = state;
+
+document.getElementById("habit-list").addEventListener("click", (e) => {
+    const li = e.target.closest(".habit-item");
+    if (!li) return;
+    state.selectedHabitId = li.dataset.habitId;
+    save();
+    render();
+});
