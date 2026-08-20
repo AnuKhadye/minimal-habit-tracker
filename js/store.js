@@ -3,7 +3,7 @@ const STORAGE_KEY = "habit-tracker-v1";
 export const state = {
     habits: [],
     completions: {},
-    selectedHabitsId: null
+    selectedHabitId: null
 };
 
 export function save() {
@@ -20,5 +20,15 @@ export function load() {
     }
 }
 
+export function addHabit(name, target = null) {
+    const habit = {
+        id: crypto.randomUUID(),
+        name: name,
+        target: target,
+        createdAt: Date.now(),
+    };
+    state.habits.push(habit);
+    return habit
+}
 
 
